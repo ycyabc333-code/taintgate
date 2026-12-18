@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taintgate"
+version = "0.1.0"
+description = "Taint-aware, fingerprint-bound tool execution gate and single-use approval ledger for AI agents."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "ycyabc333-code"}]
+keywords = ["ai-agents", "prompt-injection", "security", "tool-calling", "approval-ledger", "sandbox", "toctou"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/ycyabc333-code/taintgate"
+Repository = "https://github.com/ycyabc333-code/taintgate"
+Issues = "https://github.com/ycyabc333-code/taintgate/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
